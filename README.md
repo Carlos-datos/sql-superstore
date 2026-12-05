@@ -45,7 +45,7 @@ Practicar los filtros básicos de SQL: `WHERE`, `AND`/`OR`, `IN`, `BETWEEN`, `LI
 3. Abre `superstore.db` en DB Browser for SQLite.
 4. En la pestaña **Execute SQL**, ejecuta una consulta de `consultas.sql` a la vez.
 
-## Preguntas y resultados
+## Resultados Destacados 
 
 | # | Pregunta | Resultado |
 |---|---|---|
