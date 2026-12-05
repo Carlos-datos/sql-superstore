@@ -65,3 +65,8 @@ Practicar los filtros básicos de SQL: `WHERE`, `AND`/`OR`, `IN`, `BETWEEN`, `LI
 - Resumir datos con `GROUP BY` y funciones como `SUM` y `AVG`.
 - Combinar tablas con `JOIN`.
 - Repetir el análisis con Python y pandas.
+
+## Autor
+
+Carlos, aprendiendo análisis de datos con Python y SQL.
+GitHub: https://github.com/Carlos-datos
